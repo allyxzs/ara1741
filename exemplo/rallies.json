@@ -1,0 +1,68 @@
+{
+  "rallies": [
+    {
+      "shots": 18,
+      "length": 11,
+      "boast": 2,
+      "winner": true,
+      "error": false,
+      "seconds": 42
+    },
+    {
+      "shots": 24,
+      "length": 16,
+      "boast": 3,
+      "winner": false,
+      "error": true,
+      "seconds": 55
+    },
+    {
+      "shots": 12,
+      "length": 6,
+      "boast": 2,
+      "winner": true,
+      "error": false,
+      "seconds": 28
+    },
+    {
+      "shots": 30,
+      "length": 21,
+      "boast": 4,
+      "winner": false,
+      "error": false,
+      "seconds": 71
+    },
+    {
+      "shots": 9,
+      "length": 4,
+      "boast": 1,
+      "winner": false,
+      "error": true,
+      "seconds": 20
+    },
+    {
+      "shots": 21,
+      "length": 14,
+      "boast": 3,
+      "winner": true,
+      "error": false,
+      "seconds": 49
+    },
+    {
+      "shots": 16,
+      "length": 10,
+      "boast": 2,
+      "winner": false,
+      "error": false,
+      "seconds": 37
+    },
+    {
+      "shots": 27,
+      "length": 18,
+      "boast": 3,
+      "winner": true,
+      "error": false,
+      "seconds": 63
+    }
+  ]
+}
